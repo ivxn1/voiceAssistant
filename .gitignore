@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+
+# MacOS
+.DS_Store
+__MACOSX/
+
+# Models / large files
+*.pt
+*.bin
+*.npy
+*.npz
+
+# Other
+*.wav
